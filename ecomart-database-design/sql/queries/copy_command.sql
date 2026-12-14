@@ -1,0 +1,1 @@
+\copy salesRecords FROM 'C:/Users/Monchelle/OneDrive/Desktop/D597/100000_Sales_Records.csv' WITH (FORMAT CSV, HEADER true);
