@@ -232,3 +232,53 @@ Both database designs included an evaluation of scalability and data protection 
 ### Scalability Considerations
 
 - Supporting future
+
+## 📂 Dataset Information & Availability
+
+This project utilized structured and semi-structured datasets
+provided for the D597 Relational and Non-Relational Database
+Design & Implementation course at Western Governors University.
+
+### Data Sources
+
+**Relational Database**
+- Format: CSV
+- Purpose: Support relational database implementation,
+  SQL querying, and performance optimization.
+
+**Non-Relational Database**
+- Format: JSON
+- Purpose: Support NoSQL database implementation,
+  document-based data retrieval, and query optimization.
+
+### Dataset Availability
+
+One of the original datasets exceeds GitHub's standard
+file upload size limitations and is not included in
+this repository.
+
+The repository contains the database implementation
+scripts, query logic, and supporting documentation
+demonstrating how the dataset was processed and analyzed.
+
+The original dataset was provided through the WGU
+course assessment environment.
+
+Access to the original dataset may be restricted
+to authorized course participants.
+
+### Reproducibility
+
+The database implementation scripts demonstrate:
+
+1. Database creation and configuration.
+2. Data import and mapping procedures.
+3. SQL and NoSQL query development.
+4. Query execution and validation.
+5. Database performance optimization.
+
+Users with access to the original datasets can
+follow the documented implementation process
+to reproduce the database analysis.
+
+---
